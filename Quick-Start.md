@@ -6,7 +6,7 @@ The first step is to ensure that the IG is building in its initial state.
 This is done by running the 'genonce' script that's included in IG. 
 If this build fails and you're unable to determine why, please log 
 an Issue in the GitHub repository of the [ig-starter](https://github.com/cqframework/ig-starter/issues). 
-Once you're able to successfully build the IG you're ready to begin 
+Once you're able to successfully build the IG you can begin 
 changing filenames and values to better suite your new IG. 
 
 The /input/ig-starter.xml file contains your ImplementationGuide resource. 
