@@ -2,8 +2,8 @@
 The easiest way to start a new Implementation Guide (IG) that uses the WHO IG Template is to begin with a copy of the [CQF ig-starter IG](https://github.com/cqframework/ig-starter). This is an IG that includes the basic structure of an IG that uses the CQF base IG template. 
 
 To create your new IG, copy the content (with the exception of the .git directory) of [ig-starter](https://github.com/cqframework/ig-starter) to a new directory. 
-The first step is to ensure that the IG is building in its initial state. 
-This is done by running the 'genonce' script that's included in IG. 
+Once copied, the first step is to ensure that the IG is building in its initial state. 
+This is done by running the 'genonce' script that's included in the IG. 
 If this build fails and you're unable to determine why, please log 
 an Issue in the GitHub repository of the [ig-starter](https://github.com/cqframework/ig-starter/issues). 
 Once you're able to successfully build the IG you can begin 
