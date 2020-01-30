@@ -48,4 +48,4 @@ In addition to the expectation that your IG contain certain directories and plac
 ```
 
 ### Getting Started
-See the [Quick Start]() page for a guide on how to start a new IG that uses this template.
+See the [Quick Start](https://github.com/who-int/ig-template-who/wiki/Quick-Start) page for a guide on how to start a new IG that uses this template.
