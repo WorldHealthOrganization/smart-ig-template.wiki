@@ -25,22 +25,6 @@ ig = input/core.xml
 template = who.fhir.template
 usage-stats-opt-out = false
 ```
-Your implementation guide must satisfy the requirements described in the following 'Requirements' section. If it does not meet these requirements, the publisher build will fail.
-
-## Requirements
-This template defines WHO-specific styling and navigation that will be applied when your IG is rendered. The base [HL7 FHIR IG template](https://github.com/HL7/ig-template-base) that this template descends from introduces a few requirements for how your Implementation Guide should be defined and organized.
-
-### Directory Structure
-When the IG publisher loads the IG and the resources contained in it, it looks for those resource definitions in specific locations. These locations are registered in the base [HL7 FHIR IG template](https://github.com/HL7/ig-template-base) template and so it's required that your resource files be located in expected directories. The WHO template adopts and does not modify the expectations defined for that template. Those expectations are documented [here](https://github.com/cqframework/cqf-ig-template/wiki/Directory-Convention)
-
-### Files
-In addition to the expectation that your IG contain certain directories and place resource files there, the following files are also required:
-
-```
-/ig.ini
-/input/ignoreWarnings.txt
-/input/yourigname.xml
-```
 
 ### Getting Started
 See the [Quick Start](https://github.com/who-int/ig-template-who/wiki/Quick-Start) page for a guide on how to start a new IG that uses this template.
