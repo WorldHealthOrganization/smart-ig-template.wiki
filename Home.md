@@ -24,11 +24,6 @@ You should be somewhat familiar with the construction and consumption of [FHIR I
 ig = input/core.xml
 template = who.fhir.template
 usage-stats-opt-out = false
-copyrightyear = 2019+
-license = CC0-1.0
-version = 0.1.0
-ballotstatus = CI Build
-fhirspec = http://hl7.fhir.org/fhir/R4
 ```
 Your implementation guide must satisfy the requirements described in the following 'Requirements' section. If it does not meet these requirements, the publisher build will fail.
 
